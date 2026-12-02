@@ -6,25 +6,25 @@
     {
       "type": "hysteria2",
       "tag": "🇭🇰 中国香港 (Hong Kong) 01 (家宽) - xiaohe",
-      "server": "4be94ac1-tpneo0-tv7zgh-1ijh5.hk3.hyhuawei.com",
+      "server": "116.48.34.227",
       "server_port": 443,
-      "password": "f7d95364-607b-11ee-93af-f23c91369f2d",
+      "password": "9bfd0dde-957e-11ec-a8bf-f23c91cfbbc9",
       "tls": {
         "enabled": true,
-        "server_name": "4be94ac1-tpneo0-tv7zgh-1ijh5.hk3.hyhuawei.com",
-        "insecure": true
+        "server_name": "3e40c275-tpneo0-ttyyk7-1h0r9.hk3.hyhuawei.com",
+        "insecure": false
       }
     },
     {
       "type": "hysteria2",
       "tag": "🇭🇰 中国香港 (Hong Kong) 02 (家宽) - xiaohe",
-      "server": "quick.634570.xyz",
-      "server_port": 34567,
-      "password": "alvin9999.com",
+      "server": "51c3e4a7-tpneo0-typ01r-1p0be.nw4.hyhuawei.com",
+      "server_port": 443,
+      "password": "55cce5a4-56b7-11ee-af82-f23c9164ca5d",
       "tls": {
         "enabled": true,
-        "server_name": "quick.634570.xyz",
-        "insecure": false
+        "server_name": "51c3e4a7-tpneo0-typ01r-1p0be.nw4.hyhuawei.com",
+        "insecure": true
       }
     },
     {

@@ -5,21 +5,21 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇭🇰 中国香港 (Hong Kong) 01 (家宽) - xiaohe
-  server: 4be94ac1-tpneo0-tv7zgh-1ijh5.hk3.hyhuawei.com
+  server: 116.48.34.227
   port: 443
   udp: true
   type: hysteria2
-  password: f7d95364-607b-11ee-93af-f23c91369f2d
-  sni: 4be94ac1-tpneo0-tv7zgh-1ijh5.hk3.hyhuawei.com
-  skip-cert-verify: true
+  password: 9bfd0dde-957e-11ec-a8bf-f23c91cfbbc9
+  sni: 3e40c275-tpneo0-ttyyk7-1h0r9.hk3.hyhuawei.com
+  skip-cert-verify: false
 - name: 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - xiaohe
-  server: quick.634570.xyz
-  port: 34567
+  server: 51c3e4a7-tpneo0-typ01r-1p0be.nw4.hyhuawei.com
+  port: 443
   udp: true
   type: hysteria2
-  password: alvin9999.com
-  sni: quick.634570.xyz
-  skip-cert-verify: false
+  password: 55cce5a4-56b7-11ee-af82-f23c9164ca5d
+  sni: 51c3e4a7-tpneo0-typ01r-1p0be.nw4.hyhuawei.com
+  skip-cert-verify: true
 - name: 🇭🇰 中国香港 (Hong Kong) 03 (家宽) - xiaohe
   server: 5641sdds.df6h451rh.xin
   port: 443

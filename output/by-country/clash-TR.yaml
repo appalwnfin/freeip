@@ -10,20 +10,32 @@ proxies:
   udp: true
   type: ss
   cipher: chacha20-ietf-poly1305
-  password: lZZzfo1mqH7PqnloAogdi2XBhlgiofMy
+  password: bxatFv0WVW59HgDnZ2iJGMHdXawzT-FH
 - name: 🇹🇷 土耳其 (Turkey) 02 - xiaohe
-  server: tr1.pedramhost.ir
-  port: 57367
+  server: still-bar-5702.vpnetwork3567.workers.dev
+  port: 443
   udp: true
   type: vless
-  uuid: f3a4b1fe-3090-4c79-af4c-e6712ab1f83f
+  uuid: 963A4918-A630-29DA-A873-093CDF8AD784
+  tls: true
+  servername: still-bar-5702.vpnetwork3567.workers.dev
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /
+- name: 🇹🇷 土耳其 (Turkey) 03 - xiaohe
+  server: 185.71.216.177
+  port: 2195
+  udp: true
+  type: vless
+  uuid: 9654f1a9-8dbc-4897-85ea-c077a52b3857
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: DN5-6pEo8XE3S7MzxzNFVCPPRk87KirDt8yUybpdmWE
-    short-id: 9fddc2f52909d4d3
-  servername: play.google.com
-  client-fingerprint: firefox
+    public-key: OKksVHWL5JepTv7if7Ta_L_7vn8OxW0INwV71HJM1jI
+    short-id: 3869d49a9a79e06a
+  servername: www.apple.com
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
@@ -31,6 +43,7 @@ proxy-groups:
   - AUTO
   - 🇹🇷 土耳其 (Turkey) 01 - xiaohe
   - 🇹🇷 土耳其 (Turkey) 02 - xiaohe
+  - 🇹🇷 土耳其 (Turkey) 03 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -38,5 +51,6 @@ proxy-groups:
   proxies:
   - 🇹🇷 土耳其 (Turkey) 01 - xiaohe
   - 🇹🇷 土耳其 (Turkey) 02 - xiaohe
+  - 🇹🇷 土耳其 (Turkey) 03 - xiaohe
 rules:
 - MATCH,PROXIES
