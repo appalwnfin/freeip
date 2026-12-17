@@ -20,7 +20,7 @@
       "tls": {
         "enabled": true,
         "server_name": "liked-doe.otter826.click",
-        "insecure": true
+        "insecure": false
       }
     },
     {
@@ -44,7 +44,11 @@
       "tls": {
         "enabled": true,
         "server_name": "glad-mallard.otter826.click",
-        "insecure": false
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
       }
     },
     {
