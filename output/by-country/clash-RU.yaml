@@ -25,20 +25,31 @@ proxies:
   cipher: chacha20-ietf-poly1305
   password: JYevOrmujurJsNP1ata0kNfjsxwFLAhgD73mrZPJP1I=
 - name: 🇷🇺 俄罗斯 (Russia) 03 - xiaohe
-  server: xinnusvpn.duckdns.org
-  port: 8443
+  server: 188.130.233.23
+  port: 8506
   udp: true
   type: vless
-  uuid: c90395e6-2140-47ad-a54d-9b166729d3ef
+  uuid: 878df5a3-3743-433b-b8cf-8120fc62000b
+  flow: xtls-rprx-vision
   tls: true
-  servername: xinnusvpn.duckdns.org
+  servername: loravu.karzino-connected.com
   skip-cert-verify: false
   client-fingerprint: firefox
+- name: 🇷🇺 俄罗斯 (Russia) 04 - xiaohe
+  server: 185.178.208.167
+  port: 443
+  udp: true
+  type: vless
+  uuid: dfa197a9-e411-4a3c-aaa0-5ffcd90ac497
+  tls: true
+  servername: trx.tools
+  skip-cert-verify: false
+  client-fingerprint: edge
   network: ws
   ws-opts:
-    path: /wsnl
+    path: /api/v2/partner-ddg/
     headers:
-      Host: xinnusvpn.duckdns.org
+      Host: s677777.autokupol.ru
 proxy-groups:
 - name: PROXIES
   type: select
@@ -47,6 +58,7 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 01 - xiaohe
   - 🇷🇺 俄罗斯 (Russia) 02 - xiaohe
   - 🇷🇺 俄罗斯 (Russia) 03 - xiaohe
+  - 🇷🇺 俄罗斯 (Russia) 04 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -55,5 +67,6 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 01 - xiaohe
   - 🇷🇺 俄罗斯 (Russia) 02 - xiaohe
   - 🇷🇺 俄罗斯 (Russia) 03 - xiaohe
+  - 🇷🇺 俄罗斯 (Russia) 04 - xiaohe
 rules:
 - MATCH,PROXIES
