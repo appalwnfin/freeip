@@ -23,18 +23,20 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: chrome
+  client-fingerprint: random
 - name: 🇮🇪 爱尔兰 (Ireland) 03 - xiaohe
-  server: 151.245.149.8
-  port: 1270
+  server: 151.245.149.7
+  port: 52014
   udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
   tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: ''
 - name: 🇮🇪 爱尔兰 (Ireland) 04 - xiaohe
   server: 151.245.149.15
   port: 11371
@@ -47,7 +49,7 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇮🇪 爱尔兰 (Ireland) 05 - xiaohe
-  server: 149.34.243.244
+  server: 151.245.149.8
   port: 1270
   udp: true
   type: vmess
@@ -58,19 +60,6 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇮🇪 爱尔兰 (Ireland) 06 - xiaohe
-  server: 151.245.149.7
-  port: 52014
-  udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
-- name: 🇮🇪 爱尔兰 (Ireland) 07 - xiaohe
   server: 151.245.149.17
   port: 1270
   udp: true
@@ -81,6 +70,12 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
+- name: 🇮🇪 爱尔兰 (Ireland) 07 - xiaohe
+  server: 18.201.214.56
+  port: 80
+  udp: true
+  type: vless
+  uuid: ff1c539d-1ec9-43c6-855e-46167eed6a46
 proxy-groups:
 - name: PROXIES
   type: select
