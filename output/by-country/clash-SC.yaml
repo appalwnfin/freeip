@@ -40,7 +40,7 @@ proxies:
     public-key: 1NW9DQLSRIp0w5yRRxl6MIBwfG9N_qFC_wmOeLxZRy8
     short-id: 5bdc33e6167b1475
   servername: ec5a2bg.es2.hopnode.icu
-  client-fingerprint: firefox
+  client-fingerprint: chrome
   network: grpc
   grpc-opts:
     grpc-service-name: fbff9296e4c2
