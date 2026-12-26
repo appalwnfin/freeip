@@ -44,7 +44,7 @@
         "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "random"
         },
         "reality": {
           "enabled": true,
@@ -90,21 +90,26 @@
     {
       "type": "vless",
       "tag": "🇹🇷 土耳其 (Turkey) 07 - xiaohe",
-      "server": "79.182.72.146",
-      "server_port": 443,
-      "uuid": "45e66283-51ea-4184-8104-bef27b73b989",
-      "flow": "xtls-rprx-vision",
+      "server": "104.17.148.22",
+      "server_port": 8443,
+      "uuid": "06f8e342-d637-490e-9cb4-f47e2a53563e",
       "tls": {
         "enabled": true,
-        "server_name": "6eceedt.tr2.safetunn.shop",
+        "server_name": "tr63.msi-tech.ir",
+        "insecure": false,
+        "alpn": [
+          "http/1.1"
+        ],
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY",
-          "short_id": "35743ad235e9b7aa"
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "tr63.msi-tech.ir"
         }
       }
     },

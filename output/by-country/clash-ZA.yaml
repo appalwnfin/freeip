@@ -12,14 +12,7 @@ proxies:
   cipher: chacha20-ietf-poly1305
   password: aduB9HGxQHjA2SBMRjkHX6
 - name: 🇿🇦 南非 (South Africa) 02 - xiaohe
-  server: 217.217.207.18
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇿🇦 南非 (South Africa) 03 - xiaohe
-  server: 102.209.116.7
+  server: 217.217.207.7
   port: 52014
   udp: true
   type: vless
@@ -30,8 +23,30 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: random
+  client-fingerprint: firefox
+- name: 🇿🇦 南非 (South Africa) 03 - xiaohe
+  server: 217.217.207.6
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 - name: 🇿🇦 南非 (South Africa) 04 - xiaohe
+  server: 217.217.207.8
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇿🇦 南非 (South Africa) 05 - xiaohe
   server: 217.217.207.16
   port: 52014
   udp: true
@@ -44,20 +59,9 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: firefox
-- name: 🇿🇦 南非 (South Africa) 05 - xiaohe
+- name: 🇿🇦 南非 (South Africa) 06 - xiaohe
   server: 217.217.207.15
   port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇿🇦 南非 (South Africa) 06 - xiaohe
-  server: 217.217.207.8
-  port: 1270
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -78,18 +82,29 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇿🇦 南非 (South Africa) 08 - xiaohe
-  server: 217.217.207.6
-  port: 11371
+  server: platform115.golnamakcert.top
+  port: 80
   udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
+  type: vless
+  uuid: e13cf851-b4fd-413b-8d49-146e6eb8e5d4
+  network: ws
+  ws-opts:
+    path: /platform115
+    headers:
+      Host: platform115.halalkhor.info
 - name: 🇿🇦 南非 (South Africa) 09 - xiaohe
-  server: 217.217.207.7
+  server: platform113.golnamakcert.top
+  port: 80
+  udp: true
+  type: vless
+  uuid: e13cf851-b4fd-413b-8d49-146e6eb8e5d4
+  network: ws
+  ws-opts:
+    path: /platform113
+    headers:
+      Host: '['
+- name: 🇿🇦 南非 (South Africa) 10 - xiaohe
+  server: 102.209.116.7
   port: 52014
   udp: true
   type: vless
@@ -100,8 +115,8 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: firefox
-- name: 🇿🇦 南非 (South Africa) 10 - xiaohe
+  client-fingerprint: random
+- name: 🇿🇦 南非 (South Africa) 11 - xiaohe
   server: 129.232.175.90
   port: 8443
   udp: true
@@ -113,7 +128,7 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: adfstat.yandex.ru
-  client-fingerprint: chrome
+  client-fingerprint: random
 proxy-groups:
 - name: PROXIES
   type: select
@@ -129,6 +144,7 @@ proxy-groups:
   - 🇿🇦 南非 (South Africa) 08 - xiaohe
   - 🇿🇦 南非 (South Africa) 09 - xiaohe
   - 🇿🇦 南非 (South Africa) 10 - xiaohe
+  - 🇿🇦 南非 (South Africa) 11 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -144,5 +160,6 @@ proxy-groups:
   - 🇿🇦 南非 (South Africa) 08 - xiaohe
   - 🇿🇦 南非 (South Africa) 09 - xiaohe
   - 🇿🇦 南非 (South Africa) 10 - xiaohe
+  - 🇿🇦 南非 (South Africa) 11 - xiaohe
 rules:
 - MATCH,PROXIES
